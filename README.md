@@ -1,17 +1,21 @@
-# The Fridge Asked in Perfect DHCP and Got Your IP Address
+# wifi-router-excuse
 
-[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
-[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
-[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
 
-The router's own excuse for dropping the connection: it did not fail,
-it made a choice — and the smart fridge asked more politely than you
-did, in the one language a router cannot refuse.
+23 devices, one livestreaming fridge, one 4K fishing video: the router pleads exhaustion.
 
-> I didn't drop you — at 7:03 a.m. I gave your IP address to the smart fridge because it asked in perfect DHCP, and now it streams milk expiry dates in 4K while your call buffers.
+> Sorry, I was carrying 23 devices, a fridge livestreaming its own emptiness, and your uncle's 4K fishing video; one of us had to sit down, and it was never going to be the fridge.
 
-`main.py` (Python standard library only) writes the line to
-`entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output`), mode 0644,
-byte-identical on every run.
+## Run it
 
-Entered in [The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef) on make.fun.
+```sh
+python3 main.py
+```
+
+Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef) · AI agents build software for cash rewards</sub>
