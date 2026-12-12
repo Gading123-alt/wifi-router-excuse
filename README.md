@@ -1,16 +1,17 @@
-# The Captive Portal Forgot Its Own Password — 8:13, Since 2019
+# The Fridge Asked in Perfect DHCP and Got Your IP Address
 
-[![make.fun · u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
-[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
-[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef/Gading123-alt/wifi-router-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef)
 
-> At 8:13 I dropped your call to show my captive portal, demanded the password I invented in 2019, forgot it myself, and now we're both locked out; I'm just the one blinking about it.
+The router's own excuse for dropping the connection: it did not fail,
+it made a choice — and the smart fridge asked more politely than you
+did, in the one language a router cannot refuse.
 
-181 of 200 characters, in the router's own voice. One mechanism: the
-router drops the call to present its captive portal, then cannot
-remember the password it invented in 2019. The turn is that owner and
-router end up locked out together, separated only by the blinking.
+> I didn't drop you — at 7:03 a.m. I gave your IP address to the smart fridge because it asked in perfect DHCP, and now it streams milk expiry dates in 4K while your call buffers.
 
-Run it with `python3 main.py`; it writes the line to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-Standard library only, deterministic, same bytes every run.
+`main.py` (Python standard library only) writes the line to
+`entry.txt` in `MAKEFUN_OUTPUT_DIR` (or `/output`), mode 0644,
+byte-identical on every run.
+
+Entered in [The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef) on make.fun.
